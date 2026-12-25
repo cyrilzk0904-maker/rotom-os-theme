@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="rotom-grid-light" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#008cb8" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#008cb8" fill-opacity="0.32"/>
+    </pattern>
+    <radialGradient id="plasma-glow-light" cx="85%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#ff6b35" stop-opacity="0.2"/>
+      <stop offset="45%" stop-color="#00b4d8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f3f6fb" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .pulse {
+        animation: rotomPulse 5.5s ease-in-out infinite;
+      }
+      @keyframes rotomPulse {
+        0%, 100% { opacity: 0.38; }
+        50% { opacity: 0.76; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; opacity: 0.55; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#rotom-grid-light)"/>
+  <rect width="1200" height="800" fill="url(#plasma-glow-light)"/>
+
+  <!-- Corner HUD brackets -->
+  <g fill="none" stroke="#008cb8" stroke-opacity="0.45" stroke-width="2" stroke-linecap="square">
+    <path d="M 28 56 L 28 28 L 56 28"/>
+    <path d="M 1144 28 L 1172 28 L 1172 56"/>
+    <path d="M 28 744 L 28 772 L 56 772"/>
+    <path d="M 1144 772 L 1172 772 L 1172 744"/>
+  </g>
+
+  <!-- Bottom-right Rotom Form Module Dock (Heat, Wash, Frost, Fan, Mow + Core) -->
+  <g class="pulse" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 760 760 L 1066 760" stroke="#008cb8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <g transform="translate(792, 732)" stroke="#cf4110" stroke-width="1.6">
+      <rect x="-12" y="-10" width="24" height="18" rx="3"/>
+      <rect x="-8" y="-6" width="12" height="10" rx="1.5" fill="#cf4110" fill-opacity="0.18"/>
+      <circle cx="8" cy="-3" r="1.4" fill="#cf4110"/>
+      <circle cx="8" cy="2" r="1.4" fill="#cf4110"/>
+    </g>
+    <g transform="translate(844, 732)" stroke="#0076b8" stroke-width="1.6">
+      <rect x="-11" y="-12" width="22" height="22" rx="3"/>
+      <circle cx="0" cy="1" r="6.5" fill="#0076b8" fill-opacity="0.16"/>
+      <path d="M -5 1 Q -2 -2 0 1 T 5 1"/>
+      <line x1="-7" y1="-8" x2="7" y2="-8"/>
+    </g>
+    <g transform="translate(896, 732)" stroke="#008fa6" stroke-width="1.6">
+      <rect x="-10" y="-13" width="20" height="24" rx="3" fill="#008fa6" fill-opacity="0.14"/>
+      <line x1="-10" y1="-2" x2="10" y2="-2"/>
+      <line x1="5" y1="-8" x2="5" y2="-5"/>
+      <line x1="5" y1="2" x2="5" y2="7"/>
+    </g>
+    <g transform="translate(948, 732)" stroke="#b36b00" stroke-width="1.6">
+      <circle cx="0" cy="-3" r="9.5" fill="#b36b00" fill-opacity="0.14"/>
+      <circle cx="0" cy="-3" r="2.2" fill="#b36b00"/>
+      <path d="M 0 -5 L 0 -10 M 2 -2 L 7 1 M -2 -2 L -7 1"/>
+      <path d="M -6 10 L 6 10 M 0 6.5 L 0 10"/>
+    </g>
+    <g transform="translate(1000, 732)" stroke="#0d8a55" stroke-width="1.6">
+      <path d="M -11 4 L -11 -3 L 5 -3 L 11 4 Z" fill="#0d8a55" fill-opacity="0.16"/>
+      <path d="M -9 -3 L -13 -11 L -7 -11"/>
+      <circle cx="-7" cy="7" r="3"/>
+      <circle cx="7" cy="7" r="3"/>
+    </g>
+    <path d="M 1098 708 L 1114 678 L 1106 702 L 1126 692 L 1110 724 L 1118 702 Z" fill="#cf4110" fill-opacity="0.45" stroke="#cf4110" stroke-width="1.5"/>
+    <circle cx="1112" cy="702" r="32" stroke="#008cb8" stroke-width="1.2" stroke-dasharray="6 6"/>
+  </g>
+</svg>

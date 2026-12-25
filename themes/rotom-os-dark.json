@@ -1,0 +1,63 @@
+{
+  // Rotom OS — Dark Mode (Plasma Command Deck)
+  "id": "rotom-os-dark",
+  "label": "Rotom OS",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c111b",
+    "foreground": "#e4edf8",
+    "primary": "#ff6b35",
+    "primaryForeground": "#0b1019",
+    "codeForeground": "#5be7ff",
+    "sidebar": "#080c14",
+    "card": "#131b2b",
+    "homeGlow": "#38e8ff24",
+    "border": "#38e8ff26",
+    "cardBorder": "#38e8ff36",
+    "sidebarStrong": "#060910",
+    "cardStrong": "#182236",
+    "borderStrong": "#38e8ff4d",
+    "cardBorderStrong": "#38e8ff61",
+    "link": "#4de2ff",
+    "success": "#4ce0a0",
+    "warning": "#ffbe4f",
+    "error": "#ff6b7a"
+  },
+  "syntax": {
+    "comment": "#7389a8",
+    "punctuation": "#95aac4",
+    "property": "#5be7ff",
+    "deleted": "#ff6b7a",
+    "inserted": "#4ce0a0",
+    "tag": "#ff7d4d",
+    "constant": "#b894ff",
+    "number": "#ffbe4f",
+    "string": "#6be8b0",
+    "attrName": "#ffbe4f",
+    "builtin": "#38e8ff",
+    "operator": "#b8cce0",
+    "variable": "#e4edf8",
+    "attrValue": "#6be8b0",
+    "keyword": "#ff7d4d",
+    "function": "#5be7ff",
+    "className": "#ffbe4f",
+    "regex": "#ff9e5e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.2
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "pixelated",
+      "opacity": 0.92
+    }
+  }
+}

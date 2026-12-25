@@ -1,0 +1,13 @@
+{
+  "name": "rotom-os",
+  "displayName": "Rotom OS",
+  "version": "1.0.0",
+  "description": "Rotom-inspired AI Agent UI theme in Dark and Light modes, featuring an animated 6-form Pokémon PC Box Home screen and a hopping pixel Rotom perched above your chat composer.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "cyrilzk0904-maker",
+    "url": "https://github.com/cyrilzk0904-maker"
+  },
+  "homepage": "https://github.com/cyrilzk0904-maker/rotom-os-theme",
+  "repository": "https://github.com/cyrilzk0904-maker/rotom-os-theme"
+}

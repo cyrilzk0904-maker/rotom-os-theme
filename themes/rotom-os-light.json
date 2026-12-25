@@ -1,0 +1,63 @@
+{
+  // Rotom OS — Light Mode (Rotom Phone Studio)
+  "id": "rotom-os-light",
+  "label": "Rotom OS",
+  "mode": "light",
+  "seeds": {
+    "background": "#f3f6fb",
+    "foreground": "#141d2b",
+    "primary": "#cf4110",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#007094",
+    "sidebar": "#e8eef7",
+    "card": "#ffffff",
+    "homeGlow": "#00b4d820",
+    "border": "#141d2b1f",
+    "cardBorder": "#008cb82b",
+    "sidebarStrong": "#dde6f2",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#141d2b38",
+    "cardBorderStrong": "#008cb84d",
+    "link": "#00769e",
+    "success": "#0d8a55",
+    "warning": "#b36b00",
+    "error": "#c92a3e"
+  },
+  "syntax": {
+    "comment": "#62748c",
+    "punctuation": "#4f627a",
+    "property": "#00769e",
+    "deleted": "#c92a3e",
+    "inserted": "#0d8a55",
+    "tag": "#cf4110",
+    "constant": "#6f42c1",
+    "number": "#b36b00",
+    "string": "#0d8a55",
+    "attrName": "#b36b00",
+    "builtin": "#007f99",
+    "operator": "#3b4d63",
+    "variable": "#141d2b",
+    "attrValue": "#0d8a55",
+    "keyword": "#cf4110",
+    "function": "#00769e",
+    "className": "#b36b00",
+    "regex": "#c45100"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.16
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 0.92
+    }
+  }
+}
